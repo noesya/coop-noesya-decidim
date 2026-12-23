@@ -15,6 +15,7 @@ gem "decidim", "0.32.3"
 # gem "decidim-templates", "0.32.3"
 
 gem "bootsnap", "~> 1.3"
+gem "good_job"
 gem "puma", ">= 6.3.1"
 gem "ruby-vips", "~> 2.3"
 

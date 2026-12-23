@@ -15,8 +15,8 @@ gem "decidim", "0.32.3"
 # gem "decidim-templates", "0.32.3"
 
 gem "bootsnap", "~> 1.3"
-
 gem "puma", ">= 6.3.1"
+gem "ruby-vips", "~> 2.3"
 
 group :development, :test do
   gem "byebug", "~> 11.0", platform: :mri
